@@ -8,72 +8,91 @@ A clean, structured operating system for solo founders building from day zero to
 
 ```markdown
 founder-os/                          # Complete operating system for solo founders building from day 0 to scale
-├── README.md                        # Main documentation – explains what Founder OS is and how to use it
-├── LICENSE                          # MIT License
-├── .gitignore                       # Ignores sensitive files
-├── CHANGELOG.md                     # Track updates to the OS
+├── README.md                        # Main project documentation – explains what Founder OS is, why it exists, and how to use it
+├── LICENSE                          # MIT License – allows anyone to freely use, modify, and distribute this template
+├── .gitignore                       # Specifies files and folders that should not be committed (sensitive documents, OS junk, etc.)
+├── CHANGELOG.md                     # Records major changes and updates to the Founder OS template over time
 │
-├── company/                         # Legal, ownership, finance & governance – the foundation
-│   ├── README.md                    # Overview of company setup
-│   ├── legal/                       # Legal documents
-│   │   ├── incorporation/
-│   │   │   ├── certificate-of-incorporation.md
-│   │   │   └── bylaws.md
-│   │   ├── stock/
-│   │   │   ├── founder-stock-agreement.md
-│   │   │   └── stock-plan.md
-│   │   ├── 83b/
-│   │   │   └── 83b-election.md
-│   │   ├── board/
-│   │   │   └── initial-board-consent.md
-│   │   └── ip/
-│   │       ├── ip-assignment.md
-│   │       └── ciiaa.md
-│   ├── cap-table/
-│   │   ├── founder/founder-allocation.md
-│   │   ├── option-pool/option-pool.md
-│   │   └── investors/README.md
-│   ├── finance/
-│   │   ├── banking/bank-setup.md
-│   │   ├── accounting/accounting-setup.md
-│   │   └── taxes/tax-notes.md
-│   ├── governance/
-│   │   ├── board-minutes/README.md
-│   │   └── resolutions/README.md
-│   └── ops/
-│       ├── contracts/README.md
-│       └── agreements/README.md
+├── company/                         # Legal, ownership, finance & governance – the non-negotiable foundation of the company
+│   ├── README.md                    # Overview and guidance for the company layer (recommended Delaware C-Corp setup)
+│   │
+│   ├── legal/                       # All legal and corporate formation documents
+│   │   ├── incorporation/           # Company formation and governance rules
+│   │   │   ├── certificate-of-incorporation.md   # Summary of the Delaware Certificate of Incorporation
+│   │   │   └── bylaws.md                        # Official company bylaws
+│   │   │
+│   │   ├── stock/                   # Equity issuance and stock plan
+│   │   │   ├── founder-stock-agreement.md       # Restricted Stock Purchase Agreement for founder shares
+│   │   │   └── stock-plan.md                    # Equity Incentive Plan and option pool rules
+│   │   │
+│   │   ├── 83b/                     # Critical tax election documentation
+│   │   │   └── 83b-election.md                  # 83(b) election filing record and notes
+│   │   │
+│   │   ├── board/                   # Board governance and approvals
+│   │   │   └── initial-board-consent.md         # First board consent – adopts bylaws, issues founder shares, creates option pool
+│   │   │
+│   │   └── ip/                      # Intellectual property ownership
+│   │       ├── ip-assignment.md                 # Assignment of pre-incorporation IP to the company
+│   │       └── ciiaa.md                         # Ongoing Confidential Information & Invention Assignment Agreement
+│   │
+│   ├── cap-table/                   # Ownership tracking – the single source of truth for equity
+│   │   ├── founder/                 # Founder ownership details
+│   │   │   └── founder-allocation.md            # Founder shares, vesting, and ownership percentage
+│   │   ├── option-pool/             # Reserved equity for future hires and advisors
+│   │   │   └── option-pool.md                   # Option pool size, usage, and rules
+│   │   └── investors/               # Future investor tracking
+│   │       └── README.md                        # Notes on investor rounds and ownership changes
+│   │
+│   ├── finance/                     # Financial setup and compliance
+│   │   ├── banking/                 # Bank account setup
+│   │   │   └── bank-setup.md                    # Bank account details and access
+│   │   ├── accounting/              # Accounting tools and structure
+│   │   │   └── accounting-setup.md              # Accounting system setup and processes
+│   │   └── taxes/                   # Tax obligations
+│   │       └── tax-notes.md                     # Tax deadlines, filings, and important notes
+│   │
+│   ├── governance/                  # Formal decision history
+│   │   ├── board-minutes/           # Board meeting records
+│   │   │   └── README.md                        # Format and examples for board minutes
+│   │   └── resolutions/             # Formal board resolutions
+│   │       └── README.md                        # Record of major board decisions
+│   │
+│   └── ops/                         # Agreements and external relationships
+│       ├── contracts/               # Vendor and partner contracts
+│       │   └── README.md                        # Index of signed contracts
+│       └── agreements/              # Internal agreements
+│           └── README.md                        # NDAs, advisor agreements, etc.
 │
-├── docs/                            # Mission, vision, strategy
-│   ├── mission/mission.md
-│   ├── vision/vision.md
-│   ├── why/why-statement.md
-│   ├── pitch/pitches.md
-│   └── strategy/README.md
+├── docs/                            # High-level narrative, vision, and strategy
+│   ├── mission/mission.md           # Current mission and purpose of the company
+│   ├── vision/vision.md             # Long-term vision and goals
+│   ├── why/why-statement.md         # Founder motivation and "why" behind the company
+│   ├── pitch/pitches.md             # Pitch deck versions and materials
+│   └── strategy/README.md           # Strategic frameworks and high-level decisions
 │
-├── product/                         # What you build
-│   ├── research/
-│   │   ├── user-research.md
-│   │   ├── problem-statement.md
-│   │   ├── icp.md
-│   │   ├── hypotheses.md
-│   │   ├── validation.md
-│   │   └── positioning.md
-│   ├── features/features.md
-│   └── roadmap/roadmap.md
+├── product/                         # What you are actually building
+│   ├── research/                    # User research and validation
+│   │   ├── user-research.md         # User interviews, quotes, and insights
+│   │   ├── problem-statement.md     # Core problem definition
+│   │   ├── icp.md                   # Ideal Customer Profile
+│   │   ├── hypotheses.md            # Key hypotheses to validate
+│   │   ├── validation.md            # Validation experiments and results
+│   │   └── positioning.md           # Positioning and differentiation
+│   ├── features/features.md         # Current and planned product features
+│   └── roadmap/roadmap.md           # Product roadmap and priorities
 │
-├── growth/                          # User acquisition and adoption
-│   ├── experiments/experiments.md
-│   ├── channels/channels.md
-│   └── content/content.md
+├── growth/                          # How users discover and adopt the product
+│   ├── experiments/experiments.md   # Growth experiments, hypotheses, and results
+│   ├── channels/channels.md         # Acquisition channels and tactics
+│   └── content/content.md           # Messaging, content ideas, and hooks
 │
-├── tech/                            # Technical foundation
-│   ├── architecture.md
-│   ├── infra.md
-│   └── integrations.md
+├── tech/                            # Technical foundation and decisions
+│   ├── architecture.md              # High-level architecture and design principles
+│   ├── infra.md                     # Infrastructure, deployment, and scaling decisions
+│   └── integrations.md              # External service integrations
 │
-└── examples/                        # Sample filled templates for new users (recommended addition)
-    └── sample-company/
+└── examples/                        # Example filled templates to help new users get started
+    └── sample-company/              # Sample populated version of the OS for reference
 ```
 
 ---
