@@ -1,0 +1,39 @@
+# Sensitive / Legal / Financial files - NEVER commit these
+*.pdf
+*83b*
+*EIN*
+*bank*
+*signed*
+secrets/
+private/
+credentials/
+personal/
+
+# OS and editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-*
+
+# Environment / secret files
+.env
+.env.local
+.env.*.local
+
+# Temporary or generated files
+*.log
+tmp/
+temp/
+cache/
+
+# Large files or binaries
+*.zip
+*.tar.gz
+
+# Node.js / Build artifacts (future-proof)
+node_modules/
+dist/
+build/

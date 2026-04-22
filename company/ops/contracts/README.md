@@ -3,6 +3,7 @@
 Store agreements with external parties.
 
 Examples:
+
 - Vendors
 - Partners
 - Freelancers

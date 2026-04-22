@@ -3,6 +3,7 @@
 Formal company decisions.
 
 Examples:
+
 - Issuing stock
 - Approving contracts
 - Raising funds

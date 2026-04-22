@@ -3,6 +3,7 @@
 Record major decisions.
 
 Each entry should include:
+
 - Date
 - Decision made
 - Who approved

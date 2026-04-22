@@ -1,188 +1,203 @@
 # Founder OS
 
-This repository is a structured system for building and operating a company from day 0 to scale.
+A clean, structured operating system for solo founders building from day zero to scale.
 
-It is designed to remove guesswork by giving you a place to think, document, and make decisions across every part of the business.
+**One place for decisions, ownership, product, growth, and tech — so nothing important gets lost.**
+
+## Core structure
+
+```markdown
+founder-os/                          # Complete operating system for solo founders building from day 0 to scale
+├── README.md                        # Main documentation – explains what Founder OS is and how to use it
+├── LICENSE                          # MIT License
+├── .gitignore                       # Ignores sensitive files
+├── CHANGELOG.md                     # Track updates to the OS
+│
+├── company/                         # Legal, ownership, finance & governance – the foundation
+│   ├── README.md                    # Overview of company setup
+│   ├── legal/                       # Legal documents
+│   │   ├── incorporation/
+│   │   │   ├── certificate-of-incorporation.md
+│   │   │   └── bylaws.md
+│   │   ├── stock/
+│   │   │   ├── founder-stock-agreement.md
+│   │   │   └── stock-plan.md
+│   │   ├── 83b/
+│   │   │   └── 83b-election.md
+│   │   ├── board/
+│   │   │   └── initial-board-consent.md
+│   │   └── ip/
+│   │       ├── ip-assignment.md
+│   │       └── ciiaa.md
+│   ├── cap-table/
+│   │   ├── founder/founder-allocation.md
+│   │   ├── option-pool/option-pool.md
+│   │   └── investors/README.md
+│   ├── finance/
+│   │   ├── banking/bank-setup.md
+│   │   ├── accounting/accounting-setup.md
+│   │   └── taxes/tax-notes.md
+│   ├── governance/
+│   │   ├── board-minutes/README.md
+│   │   └── resolutions/README.md
+│   └── ops/
+│       ├── contracts/README.md
+│       └── agreements/README.md
+│
+├── docs/                            # Mission, vision, strategy
+│   ├── mission/mission.md
+│   ├── vision/vision.md
+│   ├── why/why-statement.md
+│   ├── pitch/pitches.md
+│   └── strategy/README.md
+│
+├── product/                         # What you build
+│   ├── research/
+│   │   ├── user-research.md
+│   │   ├── problem-statement.md
+│   │   ├── icp.md
+│   │   ├── hypotheses.md
+│   │   ├── validation.md
+│   │   └── positioning.md
+│   ├── features/features.md
+│   └── roadmap/roadmap.md
+│
+├── growth/                          # User acquisition and adoption
+│   ├── experiments/experiments.md
+│   ├── channels/channels.md
+│   └── content/content.md
+│
+├── tech/                            # Technical foundation
+│   ├── architecture.md
+│   ├── infra.md
+│   └── integrations.md
+│
+└── examples/                        # Sample filled templates for new users (recommended addition)
+    └── sample-company/
+```
 
 ---
 
-## What this is
+## Why Founder OS Exists
 
-Founder OS is not just a folder structure.
+Most founders scatter important information across Notion pages, Slack threads, random docs, and their own head.
 
-It is:
+Founder OS replaces that chaos with a single source of truth.
 
-- a decision system
-- a source of truth
-- a record of how and why things were built
-
-Everything important about your company should live here.
-
----
-
-## What this replaces
-
-Instead of scattered tools and lost context, this becomes:
-
-- your memory (why decisions were made)
-- your clarity (what matters now)
-- your alignment (if you bring others in)
-- your foundation (for investors, hires, and scale)
+It’s not just folders — it’s a **decision system** that helps you think clearly, document why choices were made, and stay organized as your company grows.
 
 ---
 
 ## Core Structure
 
-The system is divided into four layers:
+The repository is organized into four logical layers:
 
-### 1. Company (legal, ownership, finance)
+### 1. `company/` — Legal, Ownership & Governance
 
-The foundation of your business.
+The non-negotiable foundation.
 
-Includes:
+- Incorporation documents
+- Cap table and equity structure
+- Tax elections (83(b))
+- Banking, accounting, and compliance
+- Board decisions and contracts
 
-- incorporation documents
-- cap table and equity
-- 83(b) and tax decisions
-- banking and accounting
-- contracts and agreements
+If it involves money, ownership, or legal structure — it lives here.
 
-If it affects ownership, money, or legal structure, it lives here.
+### 2. `product/` — What You’re Building
 
----
+Where ideas become reality.
 
-### 2. Product (what you build)
+- User research and problem validation
+- Features and roadmap
+- Positioning and hypotheses
 
-The actual thing you are creating.
+### 3. `growth/` — How It Spreads
 
-Includes:
+How users discover and adopt your product.
 
-- roadmap
-- features
-- user research
-- problem definitions
+- Experiments and learnings
+- Acquisition channels
+- Messaging and content
 
-This is where you turn ideas into something real.
+### 4. `tech/` — How It Runs
 
----
+The technical foundation.
 
-### 3. Growth (how it spreads)
-
-How users find and adopt your product.
-
-Includes:
-
-- experiments
-- acquisition channels
-- messaging and content
-- conversion insights
-
-Everything here should tie back to learning what works.
+- Architecture and design decisions
+- Infrastructure and integrations
+- Technical strategy
 
 ---
 
-### 4. Tech (how it runs)
+## How to Use Founder OS
 
-The system behind the product.
+1. **Copy** this repository as your starting point.
+2. **Adapt** it to your company (replace placeholders, add your context).
+3. **Write** as you go — document decisions, not just tasks.
+4. **Update** when things change.
 
-Includes:
-
-- architecture
-- infrastructure
-- integrations
-- key technical decisions
-
-This ensures your product can scale without breaking.
+**Rule of thumb:**
+Clarity > Completeness.
+Write it down even if it’s imperfect.
 
 ---
 
-## How to use this
+## What Makes This System Powerful
 
-Treat this repository as a living system.
+- **Decisions over ideas** — Capture *why* you chose something
+- **Memory over recall** — Never lose important context
+- **Structure over chaos** — Everything has its place
+- **Future-proof** — Ready for hiring, fundraising, and scaling
 
-- Write things down as you go
-- Update documents when decisions change
-- Keep it simple, but keep it accurate
-
-Do not wait for things to be perfect.
-
-Clarity over completeness.
+Whether you're in idea validation, building an MVP, running growth experiments, or preparing to raise — this structure supports you.
 
 ---
 
-## What to document (always)
+## Principles
 
-At every stage, capture:
-
-- what decision was made
-- why it was made
-- what you expect to happen
-- what actually happened
-
-This compounds over time.
+- Simple > Complex
+- Documented > Remembered
+- Structured > Scattered
+- Ownership > Assumptions
 
 ---
 
-## Stages this supports
+## Getting Started
 
-### Idea Stage
-
-- define the problem
-- talk to users
-- shape your initial direction
-
-### Build Stage
-
-- ship your MVP
-- refine based on feedback
-- track product decisions
-
-### Validation Stage
-
-- run experiments
-- find what users actually want
-- prove willingness to pay
-
-### Growth Stage
-
-- double down on what works
-- improve conversion
-- build repeatable acquisition
-
-### Scale Stage
-
-- hire
-- raise capital
-- expand systems
-
-This structure holds across all stages.
+1. Read `company/README.md` for the legal and equity foundation
+2. Fill in your product vision in `product/`
+3. Start documenting user conversations in `product/research/`
+4. Keep equity and legal documents clean in `company/`
 
 ---
 
-## Principles behind this system
+## Who This Is For
 
-- Simple > complex
-- documented > remembered
-- structured > scattered
-- decisions > ideas
-
----
-
-## What this enables
-
-- faster decision-making
-- easier onboarding (future team)
-- cleaner investor conversations
-- less mental overhead
+- Solo founders
+- Early-stage startup teams
+- Anyone who wants to run their company with more clarity and less mental overhead
 
 ---
 
-## Final note
+## License
 
-This system will only be as valuable as you make it.
+This project is open source under the [MIT License](LICENSE).
+
+Feel free to fork it, adapt it, and make it your own.
+
+---
+
+## Final Thought
+
+This system is only as valuable as you make it.
 
 Use it consistently.
-
 Keep it honest.
+Let it evolve with your company.
 
-And let it evolve as your company grows.
+Happy building.
+
+---
+
+**Made for founders who want to focus on building — not chasing lost information.**

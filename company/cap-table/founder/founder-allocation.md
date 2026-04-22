@@ -3,6 +3,7 @@
 Define founder ownership.
 
 Include:
+
 - Total shares
 - Vesting terms
 - % ownership

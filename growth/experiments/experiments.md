@@ -3,6 +3,7 @@
 Track what you try.
 
 Include:
+
 - Hypothesis
 - Action taken
 - Result

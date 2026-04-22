@@ -3,6 +3,7 @@
 Defines how the company is governed.
 
 Include:
+
 - Board structure
 - Voting rules
 - Officer roles

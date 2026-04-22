@@ -3,6 +3,7 @@
 Document your business banking.
 
 Include:
+
 - Bank provider
 - Account details
 - Who has access

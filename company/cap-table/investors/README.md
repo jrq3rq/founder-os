@@ -3,6 +3,7 @@
 Track all investors.
 
 Include:
+
 - Name
 - Amount invested
 - Ownership %

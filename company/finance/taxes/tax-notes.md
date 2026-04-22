@@ -3,6 +3,7 @@
 Track important tax-related decisions.
 
 Include:
+
 - Filing status
 - Key deadlines
 - Notes from accountants

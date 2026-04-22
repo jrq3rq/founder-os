@@ -3,6 +3,7 @@
 First official board action.
 
 Include:
+
 - Board member(s)
 - Approval of stock issuance
 - Approval of bylaws

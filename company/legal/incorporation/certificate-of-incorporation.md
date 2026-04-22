@@ -3,6 +3,7 @@
 Store and summarize your official incorporation document here.
 
 Include:
+
 - State of incorporation (e.g., Delaware)
 - Company name
 - Authorized shares
