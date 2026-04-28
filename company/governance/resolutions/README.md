@@ -1,11 +1,13 @@
-# Resolutions
+# Board Resolutions
 
-Formal company decisions.
+All formal board resolutions and major decisions.
 
-Examples:
+Use this folder to store signed or important resolutions such as:
 
-- Issuing stock
-- Approving contracts
-- Raising funds
+- Equity grants
+- Option pool increases
+- Debt/incurring loans
+- Officer appointments
+- Major contracts
 
-Keep a record of all major actions.
+**Format recommendation:** `YYYY-MM-DD - Resolution Title.md`
