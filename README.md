@@ -48,8 +48,14 @@ founder-os/                          # Complete operating system for solo founde
 │   │   │   └── bank-setup.md                    # Bank account details and access
 │   │   ├── accounting/              # Accounting tools and structure
 │   │   │   └── accounting-setup.md              # Accounting system setup and processes
-│   │   └── taxes/                   # Tax obligations
-│   │       └── tax-notes.md                     # Tax deadlines, filings, and important notes
+│   │   ├── taxes/                   # Tax obligations
+│   │   │   └── tax-notes.md                     # Tax deadlines, filings, and important notes
+│   │   └── models/                  # Financial models and projections – single source of truth for money decisions
+│   │       ├── README.md                        # Overview of all financial models
+│   │       ├── runway.md                        # Cash runway tracker and monthly burn projections
+│   │       ├── unit-economics.md                # CAC, LTV, contribution margin, payback period
+│   │       ├── forecast.md                      # Revenue, expense & P&L forecasts (3-5 years)
+│   │       └── pricing.md                       # Pricing tiers, experiments, and strategy
 │   │
 │   ├── governance/                  # Formal decision history
 │   │   ├── board-minutes/           # Board meeting records
